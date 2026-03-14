@@ -1,12 +1,14 @@
 import React from 'react'
 import profile from "../../assets/profile.jpg"
+import coberphoto from "../../assets/coberphoto.png"
 
 const SideBar = () => {
   return (
-    <section className='font-poppins w-[300px] bg-[#FFFFFF]'>
+    <section className='font-poppins w-75 bg-[#FFFFFF]'>
 
-        <div className='bg-[#45437F]  relative h-[75px]'>
-            <img className='w-[110px] border-5 rounded-full ml-22.5 mt-[15px] absolute border-white' src={profile} alt="" />
+        <div className='  relative'>
+             <img src={coberphoto} alt="" />
+            <img className='w-27.5 border-5 rounded-full ml-22.5 top-4 absolute border-white' src={profile} alt="" />
         </div>
         <div className=' mt-18.75 '>
               <h3 className='font-bold  text-center'>MD SHAMIM</h3>
